@@ -1,4 +1,5 @@
 facebook.com, 669058839884648, DIRECT, c3e20eee3f780d68
+facebook.com, 669058839884648, DIRECT, c3e20eee3f780d68
 toponad.com, b496a15459e58248f30acf64da44235f, DIRECT, 1d49fe424a1a456d
 adagio.io, 1050, RESELLER
 adform.com, 3344, RESELLER, 9f5210a2f0999e32
