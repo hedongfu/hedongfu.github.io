@@ -103,3 +103,5 @@ video.unrulymedia.com, 839999282, RESELLER, 98c21ef9a666c68b
 xandr.com, 13293, RESELLER, f5ab79cb980f11d1
 xandr.com, 15507, RESELLER, f5ab79cb980f11d1
 zetaglobal.net, 767, RESELLER
+lijit.com, 528054, RESELLER, fafdf38b16bf6b2b
+pubnative.net, 1009970, RESELLER, d641df8625486a7b
